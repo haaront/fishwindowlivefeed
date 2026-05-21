@@ -1,0 +1,19 @@
+{
+  "name": "FishWindow Real Nearby",
+  "short_name": "FishWindow",
+  "description": "Private fishing forecast prototype that finds real nearby waters from OpenStreetMap and adjusts scores with live weather.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#06283D",
+  "theme_color": "#06283D",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
